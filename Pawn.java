@@ -10,8 +10,7 @@ public class Pawn extends Piece {
     public boolean hasMoved = false;
     @Override
     public void move(int startX, int startY, int endX, int endY, double maxDist, boolean willCheckMe, int diagCap, int horCap, int vertCap, boolean canHor, boolean canVert, boolean canDiag) {
-        if (hasMoved == true) {
-            hasMoved = false; 
+        if (hasMoved == true) { 
             vertCap = 1; 
             maxDist = 1;
         }
