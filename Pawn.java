@@ -24,4 +24,3 @@ public class Pawn extends Piece {
         System.out.println("test");
     } 
 }
-// gitdoc test comment. 
