@@ -26,3 +26,5 @@ public class Board {
         King bKing = new King();
     }
 }
+// this commment is to ensure that stuff appears on gitdoc!
+// this is the actual comment for making sure things appear on gitdoc!
